@@ -1,0 +1,44 @@
+# Godot engine cache (auto-generated, never commit)
+.godot/
+
+# Android/iOS build folders
+/android/
+/ios/
+
+# Export artifacts
+*.apk
+*.aab
+*.ipa
+*.exe
+*.zip
+*.tar.gz
+*.dmg
+*.pkg
+
+# Export presets (contains local paths; add back if your team needs it)
+export_presets.cfg
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# Editor/IDE folders
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Temporary files
+*.tmp
+*.bak
+*.orig

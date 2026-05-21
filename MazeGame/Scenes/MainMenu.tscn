@@ -1,0 +1,44 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://MazeGame/Scripts/MainMenu.gd" id="1_menu"]
+
+[node name="MainMenu" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1_menu")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.04, 0.04, 0.08, 1)
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="VBox" type="VBoxContainer" parent="CenterContainer"]
+custom_minimum_size = Vector2(320, 0)
+alignment = 1
+
+[node name="TitleLabel" type="Label" parent="CenterContainer/VBox"]
+text = "MAZE CHASER"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 64
+theme_override_colors/font_color = Color(1.0, 0.85, 0.0, 1)
+
+[node name="Spacer" type="Control" parent="CenterContainer/VBox"]
+custom_minimum_size = Vector2(0, 32)
+
+[node name="StartBtn" type="Button" parent="CenterContainer/VBox"]
+text = "START GAME"
+theme_override_font_sizes/font_size = 28
+
+[node name="Spacer2" type="Control" parent="CenterContainer/VBox"]
+custom_minimum_size = Vector2(0, 16)
+
+[node name="QuitBtn" type="Button" parent="CenterContainer/VBox"]
+text = "QUIT"
+theme_override_font_sizes/font_size = 28
+
+[connection signal="pressed" from="CenterContainer/VBox/StartBtn" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="CenterContainer/VBox/QuitBtn" to="." method="_on_quit_pressed"]
